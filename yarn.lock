@@ -2723,10 +2723,10 @@ prelude-ls@^1.2.1:
   resolved "https://registry.yarnpkg.com/prelude-ls/-/prelude-ls-1.2.1.tgz#debc6489d7a6e6b0e7611888cec880337d316396"
   integrity sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==
 
-prettier@^3.10.1:
-  version "3.10.1"
-  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.1.tgz#00b1c1872f9650ec22093d5bdafdca0fe6760f77"
-  integrity sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==
+prettier@^3.10.2:
+  version "3.10.2"
+  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.2.tgz#b5cecbafb490b54f749723ca735ee3407a5834c9"
+  integrity sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==
 
 printable-characters@^1.0.42:
   version "1.0.42"
@@ -3198,10 +3198,10 @@ supports-preserve-symlinks-flag@^1.0.0:
   resolved "https://registry.yarnpkg.com/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz#6eda4bd344a3c94aea376d4cc31bc77311039e09"
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
 
-svelte-kit-sessions@^0.4.0:
-  version "0.4.0"
-  resolved "https://registry.yarnpkg.com/svelte-kit-sessions/-/svelte-kit-sessions-0.4.0.tgz#153f0251e1f298cff427b5e1245a1836a9e293b6"
-  integrity sha512-cWjHwd+EGIuZ0p8CxSqE5EMOT8EUsoYfAnbE8QB+r6FonroYiMvTLUgv8b9dVLC55Yw3UtTntjUaZ5fKJF3XOA==
+svelte-kit-sessions@^0.5.0:
+  version "0.5.0"
+  resolved "https://registry.yarnpkg.com/svelte-kit-sessions/-/svelte-kit-sessions-0.5.0.tgz#9189e057f927f303f7d0efc3f7bdb4ff0d1e123e"
+  integrity sha512-utvC95BzPJB5CEnsv2UBreKk0R+dQ5siHDl+SUhcfz8DhO/FRft73uzM8X8Bxtfd0OrvBd9/fAHJGUINOUzESQ==
   dependencies:
     "@isaacs/ttlcache" "^1.4.1"
 
